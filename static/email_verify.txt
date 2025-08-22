@@ -1,0 +1,4 @@
+Please confirm your %NAME% mailing list %ACTION% by clicking the link below.
+If this wasn't you, you can safely ignore this email.
+
+%LINK%
