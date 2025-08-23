@@ -1,0 +1,12 @@
+#!/usr/bin/env sh
+export LIST_MGR_BASE_URL="https://list.mainlining.org"
+export LIST_MGR_NAME="Mainlining.org"
+export LIST_MGR_SMTP_FROM="no-reply@mainlining.org"
+export LIST_MGR_SMTP_HOST="mail.mainlining.org"
+export LIST_MGR_SMTP_PASSWORD="smtp_password"
+export LIST_MGR_SMTP_REPLY_TO="admins@mainlining.org"
+export LIST_MGR_SMTP_USERNAME="no-reply@mainlining.org"
+export LIST_MGR_SW_KEY="stalwart_api_key"
+export LIST_MGR_SW_URL="https://mail.mainlining.org/api/principal/linux"
+export ROCKET_ADDRESS="::"
+export ROCKET_PORT="8080"
